@@ -81,4 +81,4 @@ src/
 ## 👨‍🏫 Tác giả
 
 - ThS. Nguyễn Hữu Trung - Giảng viên hướng dẫn.
-- Sinh viên thực hiện: **[Tên của bạn]** - Khoa CNTT - HCMUTE.
+- Sinh viên thực hiện: **Huỳnh Hoài Phương - 23110289** - Khoa CNTT - HCM-UTE.
